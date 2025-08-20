@@ -1,0 +1,84 @@
+@font-face {
+  font-family: "Figtree";
+  src: url("./assets/fonts/Figtree-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("./assets/fonts/Figtree-Italic-VariableFont_wght.ttf")
+    format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+}
+
+* {
+  font-family: Figtree;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #f4d04e;
+  margin-top: 18px;
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-weight: 800;
+  font-size: 14.5px;
+}
+h1 {
+  font-size: 23.5px;
+  font-weight: 800;
+}
+body {
+  background-color: #f4d04e;
+}
+
+main {
+  background-color: white;
+  width: 340px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 25px;
+  border-radius: 20px;
+  border: solid 1px;
+  box-shadow: 10px 10px rgb(0, 0, 0);
+}
+
+.main-pic {
+  border-radius: 10px;
+  width: 340px;
+}
+
+.date {
+  font-size: 14px;
+}
+
+p {
+  color: rgba(0, 0, 0, 0.644);
+  font-weight: 500;
+  line-height: 22px;
+}
+
+footer img {
+  height: 35px;
+}
+
+footer span {
+  display: inline-block;
+  margin-left: 10px;
+  font-weight: 800;
+  position: relative;
+  bottom: 12px;
+  transform-origin: center;
+}
+
+footer:hover span,
+h1:hover {
+  transform: scale(0.95);
+  transition: transform 0.2s ease, color 0.2s ease;
+  cursor: pointer;
+  color: #f4d04e;
+}
